@@ -1,20 +1,20 @@
 {
-  "name": "tanish_graph",
-  "package": "tanish-graph",
-  "version": "1.0.0",
-  "title": "مكتبة tanish_graph — مكتبة holograph للغة APL للغة APL",
-  "description": "مكتبة holograph للغة APL. كلمات عربية للغة APL تلف حزمة holograph.",
-  "entry": "tanish_graph_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tanish-graph"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tanish_graph"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tanish_graph"
+ "name": "tanish_graph",
+ "package": "tanish-graph",
+ "version": "1.0.0",
+ "title": "مكتبة tanish_graph للغة APL",
+ "description": "مكتبة holograph للغة APL. كلمات عربية للغة APL تلف حزمة holograph.",
+ "entry": "tanish_graph_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tanish-graph"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tanish_graph"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tanish_graph"
 }
